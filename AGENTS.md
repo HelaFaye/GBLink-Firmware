@@ -74,5 +74,6 @@ This firmware repository provides the RP2040-based GB-Link/Celio-Link USB-to-Gam
 - Coordinate shared protocol changes with Celio-Server, GB-Link Switch LDN, and the adapter projects. Upstream broadly useful bug fixes to the GB-Link project while preserving project lineage and notices.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent repository is `GB-Link/GBLink-Firmware`. Canonical source repository: `Celio-Link/Celio-Firmware`.
 
 Review the actual GB-Link/Celio parent lineage, RP2040 SDK/toolchain and host/web clients together. Keep command/mode IDs and packet framing compatible.
